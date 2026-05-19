@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <path id="rimpath_4456868208" d="M 475.77 400.00 A 33.20 33.20 0 1 1 542.165 400.00" />
+    <path id="rimpath_4457045584" d="M 548.22 322.00 A 23.90 23.90 0 1 1 596.030 322.00" />
+    <path id="rimpath_4456761536" d="M 585.43 400.00 A 23.90 23.90 0 1 1 633.233 400.00" />
+    <path id="rimpath_4456861936" d="M 548.22 478.00 A 23.90 23.90 0 1 1 596.030 478.00" />
+    <path id="rimpath_4456146576" d="M 257.83 400.00 A 33.20 33.20 0 1 1 324.234 400.00" />
+    <path id="rimpath_4457285536" d="M 208.79 445.99 A 23.90 23.90 0 1 1 256.602 445.99" />
+    <path id="rimpath_4456144272" d="M 208.79 354.01 A 23.90 23.90 0 1 1 256.602 354.01" />
+  </defs>
+  <rect width="800" height="800" fill="#0a0a0f" />
+  <circle cx="400" cy="400" r="320" fill="none" stroke="#c8a96e" stroke-width="0.4" opacity="0.10" />
+  <circle cx="400" cy="400" r="295" fill="none" stroke="#c8a96e" stroke-width="0.4" opacity="0.05" />
+  <line x1="432.0" y1="400.0" x2="720.0" y2="400.0" stroke="#c8a96e" stroke-width="0.3" opacity="0.07" />
+  <line x1="422.6" y1="422.6" x2="626.3" y2="626.3" stroke="#c8a96e" stroke-width="0.3" opacity="0.07" />
+  <line x1="400.0" y1="432.0" x2="400.0" y2="720.0" stroke="#c8a96e" stroke-width="0.3" opacity="0.07" />
+  <line x1="377.4" y1="422.6" x2="173.7" y2="626.3" stroke="#c8a96e" stroke-width="0.3" opacity="0.07" />
+  <line x1="368.0" y1="400.0" x2="80.0" y2="400.0" stroke="#c8a96e" stroke-width="0.3" opacity="0.07" />
+  <line x1="377.4" y1="377.4" x2="173.7" y2="173.7" stroke="#c8a96e" stroke-width="0.3" opacity="0.07" />
+  <line x1="400.0" y1="368.0" x2="400.0" y2="80.0" stroke="#c8a96e" stroke-width="0.3" opacity="0.07" />
+  <line x1="422.6" y1="377.4" x2="626.3" y2="173.7" stroke="#c8a96e" stroke-width="0.3" opacity="0.07" />
+  <circle cx="400" cy="400" r="26" fill="#c8a96e08" stroke="#c8a96e" stroke-width="1.2" opacity="0.45" />
+  <circle cx="400" cy="400" r="12" fill="none" stroke="#c8a96e" stroke-width="0.6" opacity="0.35" />
+  <circle cx="400" cy="400" r="4" fill="#c8a96e" opacity="0.35" />
+  <line x1="400.00" y1="400.00" x2="508.97" y2="400.00" stroke="#dbbe88" stroke-width="0.7" opacity="0.30" stroke-dasharray="4,6" />
+  <circle cx="400.00" cy="400.00" r="2.4" fill="#dbbe88" opacity="0.35" />
+  <line x1="508.97" y1="400.00" x2="572.13" y2="322.00" stroke="#c8a96e" stroke-width="0.7" opacity="0.30" stroke-dasharray="4,6" />
+  <circle cx="508.97" cy="400.00" r="2.4" fill="#c8a96e" opacity="0.35" />
+  <line x1="572.13" y1="322.00" x2="572.84" y2="267.46" stroke="#a0c8a0" stroke-width="0.7" opacity="0.30" stroke-dasharray="4,6" />
+  <circle cx="572.13" cy="322.00" r="2.4" fill="#a0c8a0" opacity="0.35" />
+  <line x1="572.13" y1="322.00" x2="625.33" y2="309.96" stroke="#a0c8a0" stroke-width="0.7" opacity="0.30" stroke-dasharray="4,6" />
+  <circle cx="572.13" cy="322.00" r="2.4" fill="#a0c8a0" opacity="0.35" />
+  <line x1="508.97" y1="400.00" x2="609.33" y2="400.00" stroke="#c8a96e" stroke-width="0.7" opacity="0.30" stroke-dasharray="4,6" />
+  <circle cx="508.97" cy="400.00" r="2.4" fill="#c8a96e" opacity="0.35" />
+  <line x1="609.33" y1="400.00" x2="667.09" y2="294.93" stroke="#e8a84e" stroke-width="0.7" opacity="0.30" stroke-dasharray="4,6" />
+  <circle cx="609.33" cy="400.00" r="2.4" fill="#e8a84e" opacity="0.35" />
+  <line x1="667.09" y1="294.93" x2="686.52" y2="259.59" stroke="#e05c5c" stroke-width="0.7" opacity="0.30" stroke-dasharray="4,6" />
+  <circle cx="667.09" cy="294.93" r="2.4" fill="#e05c5c" opacity="0.35" />
+  <line x1="609.33" y1="400.00" x2="712.54" y2="338.96" stroke="#e8a84e" stroke-width="0.7" opacity="0.30" stroke-dasharray="4,6" />
+  <circle cx="609.33" cy="400.00" r="2.4" fill="#e8a84e" opacity="0.35" />
+  <line x1="712.54" y1="338.96" x2="747.25" y2="318.43" stroke="#e05c5c" stroke-width="0.7" opacity="0.30" stroke-dasharray="4,6" />
+  <circle cx="712.54" cy="338.96" r="2.4" fill="#e05c5c" opacity="0.35" />
+  <line x1="609.33" y1="400.00" x2="729.23" y2="400.00" stroke="#a0c8a0" stroke-width="0.7" opacity="0.30" stroke-dasharray="4,6" />
+  <circle cx="609.33" cy="400.00" r="2.4" fill="#a0c8a0" opacity="0.35" />
+  <line x1="609.33" y1="400.00" x2="712.54" y2="461.04" stroke="#a0c8a0" stroke-width="0.7" opacity="0.30" stroke-dasharray="4,6" />
+  <circle cx="609.33" cy="400.00" r="2.4" fill="#a0c8a0" opacity="0.35" />
+  <line x1="609.33" y1="400.00" x2="667.09" y2="505.07" stroke="#e05c5c" stroke-width="0.7" opacity="0.30" stroke-dasharray="4,6" />
+  <circle cx="609.33" cy="400.00" r="2.4" fill="#e05c5c" opacity="0.35" />
+  <line x1="508.97" y1="400.00" x2="572.13" y2="478.00" stroke="#c8a96e" stroke-width="0.7" opacity="0.30" stroke-dasharray="4,6" />
+  <circle cx="508.97" cy="400.00" r="2.4" fill="#c8a96e" opacity="0.35" />
+  <line x1="572.13" y1="478.00" x2="606.45" y2="520.39" stroke="#e05c5c" stroke-width="0.7" opacity="0.30" stroke-dasharray="4,6" />
+  <circle cx="572.13" cy="478.00" r="2.4" fill="#e05c5c" opacity="0.35" />
+  <line x1="400.00" y1="400.00" x2="291.03" y2="400.00" stroke="#e8a84e" stroke-width="0.7" opacity="0.30" stroke-dasharray="4,6" />
+  <circle cx="400.00" cy="400.00" r="2.4" fill="#e8a84e" opacity="0.35" />
+  <line x1="291.03" y1="400.00" x2="232.70" y2="445.99" stroke="#a0c8a0" stroke-width="0.7" opacity="0.30" stroke-dasharray="4,6" />
+  <circle cx="291.03" cy="400.00" r="2.4" fill="#a0c8a0" opacity="0.35" />
+  <line x1="291.03" y1="400.00" x2="232.70" y2="354.01" stroke="#c0a0e0" stroke-width="0.7" opacity="0.30" stroke-dasharray="4,6" />
+  <circle cx="291.03" cy="400.00" r="2.4" fill="#c0a0e0" opacity="0.35" />
+  <g id="ring_4456868208">
+    <circle cx="508.97" cy="400.00" r="40.99" fill="#dbbe880a" stroke="#dbbe88" stroke-width="2.66" />
+    <circle cx="508.97" cy="400.00" r="25.41" fill="none" stroke="#dbbe88" stroke-width="1.43" stroke-dasharray="7.4,4.9" opacity="0.65" />
+    <g>
+      <polygon points="508.97,386.06 511.35,394.24 518.82,390.15 514.72,397.62 522.90,400.00 514.72,402.38 518.82,409.85 511.35,405.76 508.97,413.94 506.58,405.76 499.11,409.85 503.21,402.38 495.03,400.00 503.21,397.62 499.11,390.15 506.58,394.24" fill="none" stroke="#dbbe88" stroke-width="0.98" opacity="0.8" />
+      <circle cx="508.97" cy="400.00" r="3.61" fill="none" stroke="#dbbe88" stroke-width="1.31" opacity="0.5" />
+    </g>
+    <g>
+      <circle cx="549.95" cy="400.00" r="4.10" fill="#0a0a0f" stroke="#dbbe88" stroke-width="1.64" />
+      <line x1="547.49" y1="400.00" x2="552.41" y2="400.00" stroke="#dbbe88" stroke-width="1.02" />
+      <line x1="549.95" y1="397.54" x2="549.95" y2="402.46" stroke="#dbbe88" stroke-width="1.02" />
+    </g>
+    <text font-family="monospace" font-size="6.5" fill="#dbbe88" opacity="0.5" letter-spacing="1.5">
+      <textPath href="#rimpath_4456868208">CLASS · Fibonacci</textPath>
+    </text>
+    <text x="508.97" y="453.61" text-anchor="middle" font-family="serif" font-size="9.0" fill="#dbbe88" opacity="0.88" letter-spacing="1">Fibonacci</text>
+  </g>
+  <g id="ring_4457045584">
+    <circle cx="572.13" cy="322.00" r="29.51" fill="#c8a96e0a" stroke="#c8a96e" stroke-width="1.92" />
+    <circle cx="572.13" cy="322.00" r="18.30" fill="none" stroke="#c8a96e" stroke-width="1.03" stroke-dasharray="5.3,3.5" opacity="0.65" />
+    <g>
+      <polygon points="572.13,311.61 574.49,317.91 581.12,316.81 576.85,322.00 581.12,327.20 574.49,326.09 572.13,332.39 569.77,326.09 563.13,327.20 567.41,322.00 563.13,316.81 569.77,317.91" fill="none" stroke="#c8a96e" stroke-width="0.83" opacity="0.85" />
+      <circle cx="572.13" cy="322.00" r="1.89" fill="#c8a96e" opacity="0.6" />
+    </g>
+    <g>
+      <circle cx="601.64" cy="322.00" r="2.95" fill="#0a0a0f" stroke="#c8a96e" stroke-width="1.18" />
+      <line x1="599.87" y1="322.00" x2="603.41" y2="322.00" stroke="#c8a96e" stroke-width="0.74" />
+      <line x1="601.64" y1="320.23" x2="601.64" y2="323.77" stroke="#c8a96e" stroke-width="0.74" />
+    </g>
+    <text font-family="monospace" font-size="6.5" fill="#c8a96e" opacity="0.5" letter-spacing="1.5">
+      <textPath href="#rimpath_4457045584">DEF · __init__ · (self · limit)</textPath>
+    </text>
+    <text x="572.13" y="360.60" text-anchor="middle" font-family="serif" font-size="6.5" fill="#c8a96e" opacity="0.88" letter-spacing="1">__init__</text>
+  </g>
+  <g id="ring_4456461520">
+    <circle cx="572.84" cy="267.46" r="21.25" fill="#a0c8a00a" stroke="#a0c8a0" stroke-width="1.38" />
+    <circle cx="572.84" cy="267.46" r="13.17" fill="none" stroke="#a0c8a0" stroke-width="0.74" stroke-dasharray="3.8,2.5" opacity="0.65" />
+    <g>
+      <line x1="568.59" y1="266.19" x2="577.09" y2="266.19" stroke="#a0c8a0" stroke-width="0.68" />
+      <line x1="568.59" y1="268.74" x2="577.09" y2="268.74" stroke="#a0c8a0" stroke-width="0.68" />
+    </g>
+    <g>
+      <circle cx="594.09" cy="267.46" r="2.12" fill="#0a0a0f" stroke="#a0c8a0" stroke-width="0.85" />
+      <line x1="592.81" y1="267.46" x2="595.36" y2="267.46" stroke="#a0c8a0" stroke-width="0.53" />
+      <line x1="594.09" y1="266.19" x2="594.09" y2="268.74" stroke="#a0c8a0" stroke-width="0.53" />
+    </g>
+    <text x="572.84" y="295.26" text-anchor="middle" font-family="serif" font-size="4.7" fill="#a0c8a0" opacity="0.88" letter-spacing="1">self.limit</text>
+  </g>
+  <g id="ring_4457044944">
+    <circle cx="625.33" cy="309.96" r="21.25" fill="#a0c8a00a" stroke="#a0c8a0" stroke-width="1.38" />
+    <circle cx="625.33" cy="309.96" r="13.17" fill="none" stroke="#a0c8a0" stroke-width="0.74" stroke-dasharray="3.8,2.5" opacity="0.65" />
+    <g>
+      <line x1="621.08" y1="308.69" x2="629.57" y2="308.69" stroke="#a0c8a0" stroke-width="0.68" />
+      <line x1="621.08" y1="311.24" x2="629.57" y2="311.24" stroke="#a0c8a0" stroke-width="0.68" />
+    </g>
+    <g>
+      <circle cx="646.57" cy="309.96" r="2.12" fill="#0a0a0f" stroke="#a0c8a0" stroke-width="0.85" />
+      <line x1="645.30" y1="309.96" x2="647.85" y2="309.96" stroke="#a0c8a0" stroke-width="0.53" />
+      <line x1="646.57" y1="308.69" x2="646.57" y2="311.24" stroke="#a0c8a0" stroke-width="0.53" />
+    </g>
+    <text x="625.33" y="337.76" text-anchor="middle" font-family="serif" font-size="4.7" fill="#a0c8a0" opacity="0.88" letter-spacing="1">self.cache</text>
+  </g>
+  <g id="ring_4456761536">
+    <circle cx="609.33" cy="400.00" r="29.51" fill="#c8a96e0a" stroke="#c8a96e" stroke-width="1.92" />
+    <circle cx="609.33" cy="400.00" r="18.30" fill="none" stroke="#c8a96e" stroke-width="1.03" stroke-dasharray="5.3,3.5" opacity="0.65" />
+    <g>
+      <polygon points="609.33,389.61 611.69,395.91 618.33,394.81 614.05,400.00 618.33,405.19 611.69,404.09 609.33,410.39 606.97,404.09 600.33,405.19 604.61,400.00 600.33,394.81 606.97,395.91" fill="none" stroke="#c8a96e" stroke-width="0.83" opacity="0.85" />
+      <circle cx="609.33" cy="400.00" r="1.89" fill="#c8a96e" opacity="0.6" />
+    </g>
+    <g>
+      <circle cx="638.84" cy="400.00" r="2.95" fill="#0a0a0f" stroke="#c8a96e" stroke-width="1.18" />
+      <line x1="637.07" y1="400.00" x2="640.61" y2="400.00" stroke="#c8a96e" stroke-width="0.74" />
+      <line x1="638.84" y1="398.23" x2="638.84" y2="401.77" stroke="#c8a96e" stroke-width="0.74" />
+    </g>
+    <text font-family="monospace" font-size="6.5" fill="#c8a96e" opacity="0.5" letter-spacing="1.5">
+      <textPath href="#rimpath_4456761536">DEF · compute · (self · n)</textPath>
+    </text>
+    <text x="609.33" y="438.60" text-anchor="middle" font-family="serif" font-size="6.5" fill="#c8a96e" opacity="0.88" letter-spacing="1">compute</text>
+  </g>
+  <g id="ring_4457270928">
+    <circle cx="667.09" cy="294.93" r="21.25" fill="#e8a84e0a" stroke="#e8a84e" stroke-width="1.38" />
+    <circle cx="667.09" cy="294.93" r="13.17" fill="none" stroke="#e8a84e" stroke-width="0.74" stroke-dasharray="3.8,2.5" opacity="0.65" />
+    <g>
+      <polygon points="667.09,287.96 673.13,298.41 661.06,298.41" fill="none" stroke="#e8a84e" stroke-width="0.68" opacity="0.85" />
+      <line x1="667.09" y1="295.78" x2="663.69" y2="300.20" stroke="#e8a84e" stroke-width="0.51" opacity="0.6" />
+      <line x1="667.09" y1="295.78" x2="670.49" y2="300.20" stroke="#e8a84e" stroke-width="0.51" opacity="0.6" />
+    </g>
+    <g>
+      <circle cx="688.34" cy="294.93" r="2.12" fill="#0a0a0f" stroke="#e8a84e" stroke-width="0.85" />
+      <line x1="687.07" y1="294.93" x2="689.62" y2="294.93" stroke="#e8a84e" stroke-width="0.53" />
+      <line x1="688.34" y1="293.65" x2="688.34" y2="296.20" stroke="#e8a84e" stroke-width="0.53" />
+    </g>
+    <text x="667.09" y="322.72" text-anchor="middle" font-family="serif" font-size="4.7" fill="#e8a84e" opacity="0.88" letter-spacing="1">if</text>
+  </g>
+  <g id="ring_4457270624">
+    <circle cx="686.52" cy="259.59" r="15.30" fill="#e05c5c0a" stroke="#e05c5c" stroke-width="0.99" />
+    <circle cx="686.52" cy="259.59" r="9.49" fill="none" stroke="#e05c5c" stroke-width="0.54" stroke-dasharray="2.8,1.8" opacity="0.65" />
+    <g>
+      <line x1="682.85" y1="259.59" x2="688.85" y2="259.59" stroke="#e05c5c" stroke-width="0.61" />
+      <polygon points="688.85,257.99 691.17,259.59 688.85,261.18" fill="#e05c5c" />
+    </g>
+    <g>
+      <circle cx="701.82" cy="259.59" r="1.53" fill="#0a0a0f" stroke="#e05c5c" stroke-width="0.61" />
+      <line x1="700.90" y1="259.59" x2="702.74" y2="259.59" stroke="#e05c5c" stroke-width="0.38" />
+      <line x1="701.82" y1="258.67" x2="701.82" y2="260.50" stroke="#e05c5c" stroke-width="0.38" />
+    </g>
+  </g>
+  <g id="ring_4456519600">
+    <circle cx="712.54" cy="338.96" r="21.25" fill="#e8a84e0a" stroke="#e8a84e" stroke-width="1.38" />
+    <circle cx="712.54" cy="338.96" r="13.17" fill="none" stroke="#e8a84e" stroke-width="0.74" stroke-dasharray="3.8,2.5" opacity="0.65" />
+    <g>
+      <polygon points="712.54,331.99 718.57,342.45 706.50,342.45" fill="none" stroke="#e8a84e" stroke-width="0.68" opacity="0.85" />
+      <line x1="712.54" y1="339.81" x2="709.14" y2="344.23" stroke="#e8a84e" stroke-width="0.51" opacity="0.6" />
+      <line x1="712.54" y1="339.81" x2="715.94" y2="344.23" stroke="#e8a84e" stroke-width="0.51" opacity="0.6" />
+    </g>
+    <g>
+      <circle cx="733.78" cy="338.96" r="2.12" fill="#0a0a0f" stroke="#e8a84e" stroke-width="0.85" />
+      <line x1="732.51" y1="338.96" x2="735.06" y2="338.96" stroke="#e8a84e" stroke-width="0.53" />
+      <line x1="733.78" y1="337.69" x2="733.78" y2="340.24" stroke="#e8a84e" stroke-width="0.53" />
+    </g>
+    <text x="712.54" y="366.76" text-anchor="middle" font-family="serif" font-size="4.7" fill="#e8a84e" opacity="0.88" letter-spacing="1">if</text>
+  </g>
+  <g id="ring_4457365872">
+    <circle cx="747.25" cy="318.43" r="15.30" fill="#e05c5c0a" stroke="#e05c5c" stroke-width="0.99" />
+    <circle cx="747.25" cy="318.43" r="9.49" fill="none" stroke="#e05c5c" stroke-width="0.54" stroke-dasharray="2.8,1.8" opacity="0.65" />
+    <g>
+      <line x1="743.58" y1="318.43" x2="749.58" y2="318.43" stroke="#e05c5c" stroke-width="0.61" />
+      <polygon points="749.58,316.84 751.90,318.43 749.58,320.03" fill="#e05c5c" />
+    </g>
+    <g>
+      <circle cx="762.55" cy="318.43" r="1.53" fill="#0a0a0f" stroke="#e05c5c" stroke-width="0.61" />
+      <line x1="761.63" y1="318.43" x2="763.47" y2="318.43" stroke="#e05c5c" stroke-width="0.38" />
+      <line x1="762.55" y1="317.52" x2="762.55" y2="319.35" stroke="#e05c5c" stroke-width="0.38" />
+    </g>
+  </g>
+  <g id="ring_4456522592">
+    <circle cx="729.23" cy="400.00" r="21.25" fill="#a0c8a00a" stroke="#a0c8a0" stroke-width="1.38" />
+    <circle cx="729.23" cy="400.00" r="13.17" fill="none" stroke="#a0c8a0" stroke-width="0.74" stroke-dasharray="3.8,2.5" opacity="0.65" />
+    <g>
+      <line x1="724.98" y1="398.73" x2="733.48" y2="398.73" stroke="#a0c8a0" stroke-width="0.68" />
+      <line x1="724.98" y1="401.27" x2="733.48" y2="401.27" stroke="#a0c8a0" stroke-width="0.68" />
+    </g>
+    <g>
+      <circle cx="750.48" cy="400.00" r="2.12" fill="#0a0a0f" stroke="#a0c8a0" stroke-width="0.85" />
+      <line x1="749.21" y1="400.00" x2="751.76" y2="400.00" stroke="#a0c8a0" stroke-width="0.53" />
+      <line x1="750.48" y1="398.73" x2="750.48" y2="401.27" stroke="#a0c8a0" stroke-width="0.53" />
+    </g>
+    <text x="729.23" y="427.79" text-anchor="middle" font-family="serif" font-size="4.7" fill="#a0c8a0" opacity="0.88" letter-spacing="1">result</text>
+  </g>
+  <g id="ring_4457320016">
+    <circle cx="712.54" cy="461.04" r="21.25" fill="#a0c8a00a" stroke="#a0c8a0" stroke-width="1.38" />
+    <circle cx="712.54" cy="461.04" r="13.17" fill="none" stroke="#a0c8a0" stroke-width="0.74" stroke-dasharray="3.8,2.5" opacity="0.65" />
+    <g>
+      <line x1="708.29" y1="459.76" x2="716.79" y2="459.76" stroke="#a0c8a0" stroke-width="0.68" />
+      <line x1="708.29" y1="462.31" x2="716.79" y2="462.31" stroke="#a0c8a0" stroke-width="0.68" />
+    </g>
+    <g>
+      <circle cx="733.78" cy="461.04" r="2.12" fill="#0a0a0f" stroke="#a0c8a0" stroke-width="0.85" />
+      <line x1="732.51" y1="461.04" x2="735.06" y2="461.04" stroke="#a0c8a0" stroke-width="0.53" />
+      <line x1="733.78" y1="459.76" x2="733.78" y2="462.31" stroke="#a0c8a0" stroke-width="0.53" />
+    </g>
+    <text x="712.54" y="488.83" text-anchor="middle" font-family="serif" font-size="4.7" fill="#a0c8a0" opacity="0.88" letter-spacing="1">self.cache…</text>
+  </g>
+  <g id="ring_4457321552">
+    <circle cx="667.09" cy="505.07" r="21.25" fill="#e05c5c0a" stroke="#e05c5c" stroke-width="1.38" />
+    <circle cx="667.09" cy="505.07" r="13.17" fill="none" stroke="#e05c5c" stroke-width="0.74" stroke-dasharray="3.8,2.5" opacity="0.65" />
+    <g>
+      <line x1="661.99" y1="505.07" x2="670.32" y2="505.07" stroke="#e05c5c" stroke-width="0.85" />
+      <polygon points="670.32,502.86 673.55,505.07 670.32,507.28" fill="#e05c5c" />
+    </g>
+    <g>
+      <circle cx="688.34" cy="505.07" r="2.12" fill="#0a0a0f" stroke="#e05c5c" stroke-width="0.85" />
+      <line x1="687.07" y1="505.07" x2="689.62" y2="505.07" stroke="#e05c5c" stroke-width="0.53" />
+      <line x1="688.34" y1="503.80" x2="688.34" y2="506.35" stroke="#e05c5c" stroke-width="0.53" />
+    </g>
+    <text x="667.09" y="532.87" text-anchor="middle" font-family="serif" font-size="4.7" fill="#e05c5c" opacity="0.88" letter-spacing="1">return</text>
+  </g>
+  <g id="ring_4456861936">
+    <circle cx="572.13" cy="478.00" r="29.51" fill="#c8a96e0a" stroke="#c8a96e" stroke-width="1.92" />
+    <circle cx="572.13" cy="478.00" r="18.30" fill="none" stroke="#c8a96e" stroke-width="1.03" stroke-dasharray="5.3,3.5" opacity="0.65" />
+    <g>
+      <polygon points="572.13,467.61 574.49,473.91 581.12,472.80 576.85,478.00 581.12,483.19 574.49,482.09 572.13,488.39 569.77,482.09 563.13,483.19 567.41,478.00 563.13,472.80 569.77,473.91" fill="none" stroke="#c8a96e" stroke-width="0.83" opacity="0.85" />
+      <circle cx="572.13" cy="478.00" r="1.89" fill="#c8a96e" opacity="0.6" />
+    </g>
+    <g>
+      <circle cx="601.64" cy="478.00" r="2.95" fill="#0a0a0f" stroke="#c8a96e" stroke-width="1.18" />
+      <line x1="599.87" y1="478.00" x2="603.41" y2="478.00" stroke="#c8a96e" stroke-width="0.74" />
+      <line x1="601.64" y1="476.23" x2="601.64" y2="479.77" stroke="#c8a96e" stroke-width="0.74" />
+    </g>
+    <text font-family="monospace" font-size="6.5" fill="#c8a96e" opacity="0.5" letter-spacing="1.5">
+      <textPath href="#rimpath_4456861936">DEF · sequence · (self)</textPath>
+    </text>
+    <text x="572.13" y="516.60" text-anchor="middle" font-family="serif" font-size="6.5" fill="#c8a96e" opacity="0.88" letter-spacing="1">sequence</text>
+  </g>
+  <g id="ring_4456763456">
+    <circle cx="606.45" cy="520.39" r="21.25" fill="#e05c5c0a" stroke="#e05c5c" stroke-width="1.38" />
+    <circle cx="606.45" cy="520.39" r="13.17" fill="none" stroke="#e05c5c" stroke-width="0.74" stroke-dasharray="3.8,2.5" opacity="0.65" />
+    <g>
+      <line x1="601.35" y1="520.39" x2="609.68" y2="520.39" stroke="#e05c5c" stroke-width="0.85" />
+      <polygon points="609.68,518.18 612.91,520.39 609.68,522.60" fill="#e05c5c" />
+    </g>
+    <g>
+      <circle cx="627.70" cy="520.39" r="2.12" fill="#0a0a0f" stroke="#e05c5c" stroke-width="0.85" />
+      <line x1="626.43" y1="520.39" x2="628.98" y2="520.39" stroke="#e05c5c" stroke-width="0.53" />
+      <line x1="627.70" y1="519.11" x2="627.70" y2="521.66" stroke="#e05c5c" stroke-width="0.53" />
+    </g>
+    <text x="606.45" y="548.18" text-anchor="middle" font-family="serif" font-size="4.7" fill="#e05c5c" opacity="0.88" letter-spacing="1">return</text>
+  </g>
+  <g id="ring_4456146576">
+    <circle cx="291.03" cy="400.00" r="40.99" fill="#e8a84e0a" stroke="#e8a84e" stroke-width="2.66" />
+    <circle cx="291.03" cy="400.00" r="25.41" fill="none" stroke="#e8a84e" stroke-width="1.43" stroke-dasharray="7.4,4.9" opacity="0.65" />
+    <g>
+      <polygon points="291.03,386.56 302.68,406.72 279.39,406.72" fill="none" stroke="#e8a84e" stroke-width="1.31" opacity="0.85" />
+      <line x1="291.03" y1="401.64" x2="284.48" y2="410.17" stroke="#e8a84e" stroke-width="0.98" opacity="0.6" />
+      <line x1="291.03" y1="401.64" x2="297.59" y2="410.17" stroke="#e8a84e" stroke-width="0.98" opacity="0.6" />
+    </g>
+    <g>
+      <circle cx="332.02" cy="400.00" r="4.10" fill="#0a0a0f" stroke="#e8a84e" stroke-width="1.64" />
+      <line x1="329.56" y1="400.00" x2="334.48" y2="400.00" stroke="#e8a84e" stroke-width="1.02" />
+      <line x1="332.02" y1="397.54" x2="332.02" y2="402.46" stroke="#e8a84e" stroke-width="1.02" />
+    </g>
+    <text font-family="monospace" font-size="6.5" fill="#e8a84e" opacity="0.5" letter-spacing="1.5">
+      <textPath href="#rimpath_4456146576">IF · __name__ == '__main__'</textPath>
+    </text>
+    <text x="291.03" y="453.61" text-anchor="middle" font-family="serif" font-size="9.0" fill="#e8a84e" opacity="0.88" letter-spacing="1">if</text>
+  </g>
+  <g id="ring_4457285536">
+    <circle cx="232.70" cy="445.99" r="29.51" fill="#a0c8a00a" stroke="#a0c8a0" stroke-width="1.92" />
+    <circle cx="232.70" cy="445.99" r="18.30" fill="none" stroke="#a0c8a0" stroke-width="1.03" stroke-dasharray="5.3,3.5" opacity="0.65" />
+    <g>
+      <line x1="226.80" y1="444.22" x2="238.60" y2="444.22" stroke="#a0c8a0" stroke-width="0.94" />
+      <line x1="226.80" y1="447.76" x2="238.60" y2="447.76" stroke="#a0c8a0" stroke-width="0.94" />
+    </g>
+    <g>
+      <circle cx="262.21" cy="445.99" r="2.95" fill="#0a0a0f" stroke="#a0c8a0" stroke-width="1.18" />
+      <line x1="260.44" y1="445.99" x2="263.98" y2="445.99" stroke="#a0c8a0" stroke-width="0.74" />
+      <line x1="262.21" y1="444.22" x2="262.21" y2="447.76" stroke="#a0c8a0" stroke-width="0.74" />
+    </g>
+    <text font-family="monospace" font-size="6.5" fill="#a0c8a0" opacity="0.5" letter-spacing="1.5">
+      <textPath href="#rimpath_4457285536">fib ← Fibonacci(10)</textPath>
+    </text>
+    <text x="232.70" y="484.59" text-anchor="middle" font-family="serif" font-size="6.5" fill="#a0c8a0" opacity="0.88" letter-spacing="1">fib</text>
+  </g>
+  <g id="ring_4456144272">
+    <circle cx="232.70" cy="354.01" r="29.51" fill="#c0a0e00a" stroke="#c0a0e0" stroke-width="1.92" />
+    <circle cx="232.70" cy="354.01" r="18.30" fill="none" stroke="#c0a0e0" stroke-width="1.03" stroke-dasharray="5.3,3.5" opacity="0.65" />
+    <g>
+      <circle cx="232.70" cy="354.01" r="5.90" fill="none" stroke="#c0a0e0" stroke-width="0.71" opacity="0.6" />
+      <circle cx="232.70" cy="354.01" r="2.36" fill="#c0a0e0" opacity="0.4" />
+    </g>
+    <g>
+      <circle cx="262.21" cy="354.01" r="2.95" fill="#0a0a0f" stroke="#c0a0e0" stroke-width="1.18" />
+      <line x1="260.44" y1="354.01" x2="263.98" y2="354.01" stroke="#c0a0e0" stroke-width="0.74" />
+      <line x1="262.21" y1="352.24" x2="262.21" y2="355.78" stroke="#c0a0e0" stroke-width="0.74" />
+    </g>
+    <text font-family="monospace" font-size="6.5" fill="#c0a0e0" opacity="0.5" letter-spacing="1.5">
+      <textPath href="#rimpath_4456144272">INVOKE · print · (fib.sequ…)</textPath>
+    </text>
+    <text x="232.70" y="392.61" text-anchor="middle" font-family="serif" font-size="6.5" fill="#c0a0e0" opacity="0.88" letter-spacing="1">print</text>
+  </g>
+  <text x="400" y="22" text-anchor="middle" font-family="serif" font-size="11" fill="#c8a96e" opacity="0.38" letter-spacing="4">✦  MYSTICAL · fibonacci  ✦</text>
+</svg>
